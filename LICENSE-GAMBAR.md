@@ -1,4 +1,12 @@
-# Hak pakai gambar
+# Picture license / Hak pakai gambar
+
+## English
+
+The MIT license in the `LICENSE` file covers the code only.
+
+The pictures of the MATCH ON cat (`assets/head.png`, `assets/head-hot.png`), the logo on its cap, and the pictures and models of the other animals (`assets/karakter`, `theme-src/karakter`) belong to designbyardian. You may use and share them as part of this app. For any other use, including in other products or brands, ask for permission first.
+
+## Bahasa Indonesia
 
 Lisensi MIT di berkas `LICENSE` hanya berlaku untuk kode.
 
